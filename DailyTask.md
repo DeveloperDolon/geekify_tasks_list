@@ -1835,3 +1835,17 @@ Sir, below is my *task plan for today (26/11/2026):*
 3. Deploy the *Tutor2U application to Vercel*, configure the necessary deployment settings, and verify the application in the deployed environment.
 
 *ETA:* Targeting completion of the above tasks today, subject to any unexpected technical dependencies.
+
+
+
+
+*Project: Tutor2U & Krazy Tickets*
+
+Sir, below is my *task plan for today (29/11/2026):*
+
+1. Begin implementing the *AI Integration System* for Tutor2U, focusing on the initial architecture and integration requirements.
+2. Design and develop the *AI Chatbot Interface* on the Tutor2U frontend to provide an intuitive and user-friendly conversational experience.
+3. Configure the *AI Development Environment* and install the necessary packages, dependencies, and tools required for AI system development and integration.
+4. Krazy Tickets seat plan overlapping issue fixing.
+
+*ETA:* Targeting completion of the above tasks today, subject to any unexpected technical dependencies.
