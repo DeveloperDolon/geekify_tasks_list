@@ -1849,3 +1849,16 @@ Sir, below is my *task plan for today (29/11/2026):*
 4. Krazy Tickets seat plan overlapping issue fixing.
 
 *ETA:* Targeting completion of the above tasks today, subject to any unexpected technical dependencies.
+
+
+
+
+*Project: Tutor2U*
+
+Sir, below is my *task plan for today (30/11/2026):*
+1. Design and define the *database architecture for Tutor2U AI Integration*, including the required tables, relationships, and data structures to support AI-related functionality.
+2. Implement the necessary *Data Transfer Objects (DTOs)* for the AI module to ensure structured data validation and consistent API communication.
+3. Integrate the *AI Model with the backend APIs* to establish communication between the Tutor2U application and the AI services.
+4. Configure and integrate *PostgreSQL with the pgvector extension* to establish vector database capabilities for storing and retrieving embeddings for AI-powered features.
+
+*ETA:* Targeting completion of the above tasks today, subject to any unexpected technical dependencies.
